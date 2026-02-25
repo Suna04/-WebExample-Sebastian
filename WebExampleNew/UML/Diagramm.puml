@@ -1,0 +1,49 @@
+@startuml
+'https://plantuml.com/class-diagram
+
+class WebGUI
+class Person
+class Admin
+class User
+
+Person <|-- Admin
+Person <|-- User
+
+Person .up. WebGUI : verwendet
+
+Admin <.up. WebGUI : friend
+User .up.> WebGUI : friend
+
+class WebGUI {
+    vector<User> gespeicherteNutzer;
+
+    +void login(string username, string password)
+    +void registrierung(string username, string password)
+
+    -void freigabe(string username)
+    -void loeschen(string username)
+}
+
+class Person {
+    -string username
+
+    -string name
+    -string nachname
+    -date geburtstag
+
+    +string getName()
+    +string getNachname()
+}
+
+class User {
+    -string password
+    -bool freigegeben=false;
+}
+
+class Admin {
+    -string notfallnummer
+    +void loeschen(string username);
+    +void freigeben(string username);
+}
+
+@enduml

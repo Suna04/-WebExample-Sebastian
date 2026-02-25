@@ -1,0 +1,3 @@
+/Users/m302624/CLionProjects/WebExampleNew/cmake-build-debug/CMakeFiles/WebExampleNew.dir
+/Users/m302624/CLionProjects/WebExampleNew/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/m302624/CLionProjects/WebExampleNew/cmake-build-debug/CMakeFiles/rebuild_cache.dir
